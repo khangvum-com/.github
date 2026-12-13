@@ -2,7 +2,7 @@
 
 # khangvum.com
 
-A collaborative environment hosting **_infrastructure_**, **_homelab services_**, and **_configuration management_** for the **_`khangvum.lab`_** Active Directory domain.
+A collaborative environment hosting **_infrastructure_**, **_homelab services_**, and **_configuration management_** for the **_`khangvum.com`_** Active Directory domain.
 
 ## Overview
 
